@@ -9,6 +9,7 @@
 
 - **電動車充電站管理系統** — 現職參與後端開發，負責 API 與正式環境部署維護（公司專案）
 - **[christmas-gift-draw](https://github.com/kailu1212/christmas-gift-draw)** — 聖誕交換禮物即時抽籤系統，Cloudflare Worker＋Durable Object，多裝置即時同步，實際用於 26 人活動
+- **[stock-screener](https://github.com/kailu1212/stock-screener)** — 台股多維度選股系統，整合基本面、技術面、籌碼面與產業供應鏈資料，FastAPI＋React＋Docker，含排程同步與 LLM 摘要
 - **[Smart_Toilet](https://github.com/kailu1212/Smart_Toilet)** — SmartLid 智慧馬桶蓋提醒系統，Raspberry Pi＋磁簧開關＋伺服馬達＋LINE Bot 通知
 - **[TimeToTravel](https://github.com/kailu1212/TimeToTravel)** — 旅遊與在地商家整合平台，Spring Boot＋JPA＋Redis＋WebSocket（團隊專題）
 - **[springboot-mall](https://github.com/kailu1212/springboot-mall)** — 電商後端 RESTful API，Spring Boot＋JDBC＋MySQL，含交易控制與整合測試
