@@ -1,8 +1,9 @@
 # Hi, I'm KAI 👋
 
-後端開發者，主要使用 Java／Spring Boot，正在往雲端（AWS、GCP）方向累積實作與證照。喜歡把真實生活裡的小問題做成能用的工具。
+後端開發者，以 Java／Spring Boot 為主，熟悉 RESTful API 設計、MySQL 與 Redis。作品從電商 API、旅遊平台到 IoT 提醒系統都有，近期把即時抽籤系統部署在 Cloudflare Workers 上，實際支援 26 人活動；同時準備 GCP ACE 與 AWS SAA，往雲端架構方向發展。喜歡把真實生活裡的小問題做成能用的工具。
 
 - 🌐 個人網站：[kailu.dev](https://kailu.dev)
+- 📍 Taiwan（UTC+8）
 
 ## 代表作品
 
@@ -10,7 +11,11 @@
 - **[Smart_Toilet](https://github.com/kailu1212/Smart_Toilet)** — SmartLid 智慧馬桶蓋提醒系統，Raspberry Pi＋磁簧開關＋伺服馬達＋LINE Bot 通知
 - **[TimeToTravel](https://github.com/kailu1212/TimeToTravel)** — 旅遊與在地商家整合平台，Spring Boot＋JPA＋Redis＋WebSocket（團隊專題）
 - **[springboot-mall](https://github.com/kailu1212/springboot-mall)** — 電商後端 RESTful API，Spring Boot＋JDBC＋MySQL，含交易控制與整合測試
+- **reMockable** — AI 英文模擬面試平台後端，Java 21／Spring Boot／MySQL on AWS RDS（團隊專案，repo 為 private）
 
 ## 技術
 
-`Java` `Spring Boot` `MySQL` `Redis` `JavaScript` `Python` `Cloudflare Workers` `AWS` `GCP`
+- **後端**：Java、Spring Boot、JPA、JDBC、RESTful API
+- **資料**：MySQL、Redis
+- **其他**：JavaScript、Python、Cloudflare Workers、Raspberry Pi
+- **學習中**：AWS、GCP（ACE／SAA 準備中）
