@@ -1,6 +1,6 @@
 # Hi, I'm KAI 👋
 
-後端開發者，以 Java／Spring Boot 為主，熟悉 RESTful API 設計、MySQL 與 Redis。作品從電商 API、旅遊平台到 IoT 提醒系統都有，近期把即時抽籤系統部署在 Cloudflare Workers 上，實際支援 26 人活動；同時準備 GCP ACE 與 AWS SAA，往雲端架構方向發展。喜歡把真實生活裡的小問題做成能用的工具。
+後端開發者，以 Java／Spring Boot 為主，熟悉 RESTful API 設計、MySQL 與 Redis。作品從電商 API、旅遊平台到 IoT 提醒系統都有，近期把即時抽籤系統部署在 Cloudflare Workers 上，實際支援 26 人活動。喜歡把真實生活裡的小問題做成能用的工具。
 
 - 🌐 個人網站：[kailu.dev](https://kailu.dev)
 - 📍 Taiwan（UTC+8）
@@ -19,4 +19,3 @@
 - **後端**：Java、Spring Boot、JPA、JDBC、RESTful API
 - **資料**：MySQL、Redis
 - **其他**：JavaScript、Python、Cloudflare Workers、Raspberry Pi
-- **學習中**：AWS、GCP（ACE／SAA 準備中）
